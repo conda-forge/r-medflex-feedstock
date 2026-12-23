@@ -3,7 +3,7 @@
 
 package:
   name: r-medflex
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b6a1c6ae0794c4259bcd60291d45fac37a18e50115f987554242049fa58dc71f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
